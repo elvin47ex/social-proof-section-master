@@ -1,0 +1,216 @@
+*, *::before, *::after {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    font-size: 15px;
+    font-family: 'League Spartan',sans-serif;
+    overflow: hidden;
+    position: relative;
+}
+.top-left {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 584px;
+    height: 362px;
+    background-image: url(./images/bg-pattern-top-desktop.svg);
+    background-size: auto;
+}
+.bottom-right {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 1085px;
+    height: 673px;
+    background-image: url(./images/bg-pattern-bottom-desktop.svg);
+    background-size: auto;
+}
+main {
+    max-width: 100vw;
+    width: 100%;
+    padding: 140px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap:50px;
+    overflow: hidden;
+}
+.introduce {
+    display: flex;
+    justify-content: space-between;
+}
+.introduce article:nth-of-type(1) {
+    max-width: 343px;
+    max-height: 200px;
+}
+.introduce article:nth-of-type(2) {
+    max-width: 450px;
+    max-height: 200px;
+}
+.introduce article h1 {
+    color: hsl(300, 43%, 22%);
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.introduce article p {
+    color: hsl(303, 10%, 53%);
+}
+.introduce article div {
+    width: 400px;
+    height: 30px;
+    background-color: hsl(300, 24%, 96%);
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.introduce article div:nth-of-type(2) {
+    margin-left: 30px;
+}
+.introduce article div:nth-of-type(3) {
+    margin-left: 50px;
+}
+.introduce article div span {
+    width: 100%;
+    height: 100%;
+    padding-left: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.introduce article div span::before {
+    content: "";
+    display: inline-block;
+    width: 155px;
+    height: 30px;
+    background: repeating-linear-gradient(
+    90deg,
+    gold 0,
+    gold 17px,
+    transparent 17px,
+    transparent 34px
+    );
+    background-position: center;
+    mask: url('./images/icon-star.svg') repeat-x;
+    mask-size: 17px auto;
+    mask-position: center;
+    margin-right: 23px;
+}
+.customer {
+    display: flex;
+    justify-content: space-evenly;
+    gap:20px;
+}
+.customer article:nth-of-type(2) {
+    margin-top: 20px;
+}
+.customer article:nth-of-type(3) {
+    margin-top: 40px;
+}
+.customer article {
+    max-width: 380px;
+    height: 200px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: hsl(300, 43%, 22%);
+    border-radius: 10px;
+}
+.customer article > div {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.customer article div img {
+    border-radius: 50%;
+    transform: scale(0.5) translateX(-30px);
+}
+.name {
+    transform: translateX(-10px);
+}
+.name h2 {
+    font-size: 1rem;
+    color: hsl(300, 24%, 96%);
+    margin-bottom: 5px;
+}
+.name span {
+    color: hsl(303, 10%, 53%);
+    font-size: 1rem;
+}
+.customer p {
+    color:hsl(300, 24%, 96%);
+    font-size: 20px;
+}
+@media screen and (max-width:375px) {
+    .top-left {
+        width: 374px;
+        height: 232px;
+        background-image: url(./images/bg-pattern-top-mobile.svg);
+    }
+    .bottom-right {
+        width: 375px;
+        height: 503px;
+        background-image: url(./images/bg-pattern-bottom-mobile.svg);
+    }
+    main {
+        margin-top: 20px;
+        padding: 15px;
+    }
+    .introduce {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+    .introduce article div:nth-of-type(2) {
+        margin-left: 0;
+    }
+    .introduce article div:nth-of-type(3) {
+        margin-left: 0;
+    }
+    .introduce article h1 {
+        font-size: 25px;
+        padding: 0 80px;
+        text-align: center;
+    }
+    .introduce article p {
+        font-size: 19px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .introduce article div {
+        max-width: 375px;
+        width: 100%;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .introduce article div span {
+        height: 100%;
+        padding-left: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        font-weight: 700;
+    }
+    .introduce article div span::before {
+        margin-right: 0;
+    }
+    .customer {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        font-size: 15px;
+        gap:10px;
+    }
+    .customer article:nth-of-type(2) {
+        margin-top: 0;
+    }
+    .customer article:nth-of-type(3) {
+        margin-top: 0;
+    }
+}
